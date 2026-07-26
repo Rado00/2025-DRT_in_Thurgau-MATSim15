@@ -1,0 +1,36 @@
+# --- Junk / personal files to exclude from the repo ---
+.bash_profile
+.bashrc
+dependency-reduced-pom.xml
+
+# --- Maven / Java build ---
+target/
+*.class
+*.jar
+
+# --- MATSim / cluster run outputs ---
+output/
+*.out
+slurm-*.out
+*.log
+*.events.xml.gz
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- IDE / OS ---
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# --- Env ---
+.env
