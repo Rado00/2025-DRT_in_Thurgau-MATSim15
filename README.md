@@ -13,7 +13,7 @@ It builds on [MATSim](https://www.matsim.org/) and the
 [eqasim](https://github.com/eqasim-org/eqasim-java) discrete mode-choice framework.
 
 **Related repository** — prediction/screening tool, output data and supplementary material:
-`DRT-Rural-Switzerland` (see the thesis for the DOI).
+`Muratori_Thesis_2026_Open_Repo` (see the thesis for the DOI).
 
 ---
 
@@ -75,7 +75,7 @@ Input data (network, synthetic population, facilities, zone shapefiles) are **no
 in this repository (large, partly derived from third-party sources such as Swiss Federal data
 and the eqasim Switzerland pipeline). The **DRT fleet definition files** are provided under
 `src/main/create_vehicle_xml/01_Fleet_files/`. Simulation **output data** are archived in the
-companion repository `DRT-Rural-Switzerland`.
+companion repository `Muratori_Thesis_2026_Open_Repo`.
 
 ---
 
